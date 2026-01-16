@@ -5,7 +5,7 @@ import VRMVisualizer from './components/VRMVisualizer';
 import type { VRMVisualizerRef } from './components/VRMVisualizer';
 import { Send, Settings } from 'lucide-react';
 
-const GEMINI_API_KEY = "AIzaSyCKri45f1rzyUFRW68IN_4D4GQJ6QJsncA";
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "";
 
 function App() {
     const [input, setInput] = useState('');
